@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Data (large files — sample data is committed, fresh pulls are not)
+data/fresh/
+
+# Charts (regenerated from scripts)
+research/**/charts/*.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Memory (personal — do not commit to shared repo)
+# Uncomment these if you want to keep your progress private:
+# memory/session_log.md
+# memory/research_notes.md

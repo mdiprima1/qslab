@@ -1,0 +1,17 @@
+[project]
+name = "qslab"
+version = "0.1.0"
+description = "QSL Foundation I — Research Lab"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "plotly>=5.18",
+    "yfinance>=0.2.36",
+    "scipy>=1.11",
+    "pandas-ta>=0.3.14",
+]
+
+[project.optional-dependencies]
+backtest = [
+    "vectorbt>=0.26",
+]
