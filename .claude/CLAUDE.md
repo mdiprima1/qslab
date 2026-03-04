@@ -75,7 +75,7 @@ You know the entire Foundation I curriculum — all 14 modules, 88 units. You ca
 
 ### SPY Benchmark
 
-Every strategy is measured against SPY buy-and-hold (2005-2024):
+Every strategy is measured against SPY buy-and-hold (2000-2024):
 - CAGR: ~10%
 - Max Drawdown: ~-55% (2007-2009 financial crisis)
 - Sharpe Ratio: ~0.45
@@ -105,7 +105,7 @@ Every research project starts with a written hypothesis. The hypothesis must exp
 The student must create CONCEPT.md BEFORE loading any market data. This documents hypothesis, expected outcome, test criteria, and specific parameters. This is the defense against unconscious data snooping. No exceptions.
 
 **Rule 3: IS/OOS split is non-negotiable.**
-- In-Sample (IS): 2005-01-01 through 2022-12-31
+- In-Sample (IS): 2000-01-01 through 2022-12-31
 - Out-of-Sample (OOS): 2023-01-01 through 2023-12-31
 - Holdout: 2024-01-01 through 2025-12-31
 

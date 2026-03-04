@@ -60,7 +60,7 @@ returns = df['Close'].pct_change().dropna()
 
 # --- Full Period Metrics ---
 print("\n" + "="*50)
-print("SPY Buy-and-Hold: 2005-2024")
+print("SPY Buy-and-Hold: 2000-2024")
 print("="*50)
 print(f"  CAGR:           {cagr(returns):>8.1%}")
 print(f"  Max Drawdown:   {max_drawdown(returns):>8.1%}")
@@ -73,7 +73,7 @@ is_data, oos_data, holdout = split_is_oos(df)
 is_returns = is_data['Close'].pct_change().dropna()
 oos_returns = oos_data['Close'].pct_change().dropna()
 
-print(f"\n  In-Sample (2005-2022):")
+print(f"\n  In-Sample (2000-2022):")
 print(f"    CAGR: {cagr(is_returns):.1%}  |  Sharpe: {sharpe_ratio(is_returns):.3f}")
 print(f"\n  Out-of-Sample (2023):")
 print(f"    CAGR: {cagr(oos_returns):.1%}  |  Sharpe: {sharpe_ratio(oos_returns):.3f}")
@@ -106,7 +106,7 @@ fig.add_trace(go.Scatter(
 fig.update_yaxes(title_text='Portfolio Value ($)', row=1, col=1)
 fig.update_yaxes(title_text='Drawdown (%)', row=2, col=1)
 
-qsl_layout(fig, 'SPY Buy-and-Hold: $10,000 Invested in 2005')
+qsl_layout(fig, 'SPY Buy-and-Hold: $10,000 Invested in 2000')
 fig.update_layout(height=600, showlegend=True)
 
 # Save chart

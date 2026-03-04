@@ -2,7 +2,7 @@
 Data loading, validation, and IS/OOS splitting for QSL Foundation I.
 
 All research in this course uses a consistent data split:
-- In-Sample (IS): 2005-01-01 through 2022-12-31
+- In-Sample (IS): 2000-01-01 through 2022-12-31
 - Out-of-Sample (OOS): 2023-01-01 through 2023-12-31
 - Holdout: 2024-01-01 through 2025-12-31
 
@@ -28,7 +28,7 @@ def load_sample(ticker: str = 'SPY') -> pd.DataFrame:
     Returns a DataFrame with DatetimeIndex and columns:
     Open, High, Low, Close, Volume
     """
-    path = SAMPLE_DIR / f'{ticker.lower()}_daily_2005_2024.csv'
+    path = SAMPLE_DIR / f'{ticker.lower()}_daily_2000_2024.csv'
     if not path.exists():
         available = [f.stem.split('_')[0].upper() for f in SAMPLE_DIR.glob('*_daily_*.csv')]
         raise FileNotFoundError(
@@ -39,7 +39,7 @@ def load_sample(ticker: str = 'SPY') -> pd.DataFrame:
     return df
 
 
-def pull_fresh(ticker: str, start: str = '2005-01-01', end: str = '2024-12-31') -> pd.DataFrame:
+def pull_fresh(ticker: str, start: str = '2000-01-01', end: str = '2024-12-31') -> pd.DataFrame:
     """
     Download fresh data from Yahoo Finance.
 

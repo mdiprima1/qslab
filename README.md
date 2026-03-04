@@ -39,7 +39,7 @@ claude
 | Folder | What It Contains |
 |--------|-----------------|
 | `shared/` | Code library — metrics, data tools, and more as you progress |
-| `data/sample/` | SPY daily data 2005-2024. More assets added over time |
+| `data/sample/` | SPY daily data 2000-2024. More assets added over time |
 | `research/examples/` | Solved examples with pre-registration documents |
 | `memory/` | Your progress tracker — the AI tutor reads this |
 | `.claude/` | AI tutor configuration and slash commands |

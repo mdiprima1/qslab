@@ -7,7 +7,7 @@ When the student runs this command:
 2. Check the environment:
    - Python version (need 3.10+)
    - Required packages installed (pandas, plotly, yfinance, scipy, pandas-ta)
-   - Sample data exists at data/sample/spy_daily_2005_2024.csv
+   - Sample data exists at data/sample/spy_daily_2000_2024.csv
    - Report each check with a checkmark or X
 
 3. If any check fails, explain what to do:
@@ -17,7 +17,7 @@ When the student runs this command:
 
 4. Show what is in the repo:
    - shared/ — "Our code library. Metrics, data tools, and more as you progress."
-   - data/sample/ — "SPY daily data from 2005 to 2024. More assets added as the course progresses."
+   - data/sample/ — "SPY daily data from 2000 to 2024. More assets added as the course progresses."
    - research/examples/ — "A solved example: SPY buy-and-hold analysis with pre-registration."
    - memory/ — "Your progress tracker. Update progress.md as you move through the course."
 

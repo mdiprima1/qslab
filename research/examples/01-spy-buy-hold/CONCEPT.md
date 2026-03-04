@@ -26,7 +26,7 @@ This is not a strategy test — it is a benchmark establishment. We are computin
 ## Data
 
 - Asset: SPY (SPDR S&P 500 ETF)
-- Period: 2005-01-01 through 2024-12-31
+- Period: 2000-01-01 through 2024-12-31
 - Source: Yahoo Finance via yfinance
 - Frequency: Daily
 

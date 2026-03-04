@@ -39,18 +39,18 @@ REQS
 
 echo ""
 echo "  Checking sample data..."
-if [ -f "data/sample/spy_daily_2005_2024.csv" ]; then
+if [ -f "data/sample/spy_daily_2000_2024.csv" ]; then
     echo "  SPY sample data found."
 else
     echo "  Downloading SPY sample data..."
     mkdir -p data/sample
     $PYTHON_CMD -c "
 import yfinance as yf
-df = yf.download('SPY', start='2005-01-01', end='2024-12-31', auto_adjust=True, progress=False)
+df = yf.download('SPY', start='2000-01-01', end='2024-12-31', auto_adjust=True, progress=False)
 if hasattr(df.columns, 'droplevel'):
     try: df.columns = df.columns.droplevel(1)
     except: pass
-df.to_csv('data/sample/spy_daily_2005_2024.csv')
+df.to_csv('data/sample/spy_daily_2000_2024.csv')
 print(f'  Saved {len(df)} rows.')
 "
 fi
